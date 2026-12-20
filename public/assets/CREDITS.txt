@@ -1,0 +1,22 @@
+FLIGHT ARENA / Asset credits
+
+Goku (Rigged & Animated) by Kari (keetos349)
+https://sketchfab.com/3d-models/goku-rigged-animated-3ed060df9f4a4134963e61f3ca95ee7d
+Licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+GLB distributed by https://github.com/cool1228/Anime-showdown
+Adaptations: flight posing, material tuning, animation, and framing.
+
+The uniform badge uses the character drawing from KanjiVG by Ulrich Apel.
+https://kanjivg.tagaini.net/ (kanji/0609f.svg)
+The adapted goku-emblem.svg is licensed under CC BY-SA 3.0.
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Dragon Ball Z logo: Wikimedia Commons, Dragon_Ball_Z_logo.svg.
+Dragon Ball characters and branding belong to their respective owners.
+This is an unofficial, non-commercial fan game.
+
+Coastal airfield scenery and HUD portrait: generated illustrations.
+Barlow and Barlow Condensed by Jeremy Tribby, SIL Open Font License 1.1.
+Interface icons: Lucide, ISC license.
+3D rendering: Three.js, MIT license.
